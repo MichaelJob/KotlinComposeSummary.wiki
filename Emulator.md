@@ -1,0 +1,21 @@
+Emulator Tipps&Tricks:  
+  
+### Internet connectivity  
+
+While it is necessary to have the internet access permissions set in your android manifest (AndroidManifest.xml)  
+
+<!-- Zugriff auf's Internet -->
+<uses-permission android:name="android.permission.INTERNET" />
+<uses-permission android:name="android.permission.NETWORK" />
+<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+  
+make sure that your emulator has the correct date and time set (should be automatically taken over from your machine anyways, but can fail to do so)
+otherwise access to net resources may fail, because of the wrong timestamp. Your app may then just fail to call an API and you wonder what you have missed, but it is just your emulator not being able to make the request.
+  
+### Layout
+
+Because of screen resolutions and scale-dependent Pixels it is recommended to test your layout not exclusivley in the emulator. Make sure to also have a look on a real device early on.
+  
+### Run your app multiple times
+  
+If you want to test your app, say a chat app, you can run one in the emulator and one on your real device from the same Android Studio Window. Just start on both enviroments. If you have several Android Studio Windows open (with different projects), the emulator is a one and only instance, so it shows the same app in every window. Use desktop virtualisations or another machine, if you want more than one app instance running in emulators.
