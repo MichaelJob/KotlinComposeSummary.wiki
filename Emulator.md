@@ -19,3 +19,7 @@ Because of screen resolutions and scale-dependent Pixels it is recommended to te
 ### Run your app multiple times
   
 If you want to test your app, say a chat app, you can run one in the emulator and one on your real device from the same Android Studio Window. Just start on both enviroments. If you have several Android Studio Windows open (with different projects), the emulator is a one and only instance, so it shows the same app in every window. Use desktop virtualisations or another machine, if you want more than one app instance running in emulators.
+
+### GPS Location
+
+You can set the emulators GPS Location to simulate any Location. If your app uses the GPS, make sure to start Google Maps an locate the emulator once before trying it in your app. Somehow the emulator needs this as to be able to handle GPS Location requests thereafter.
