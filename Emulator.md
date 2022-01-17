@@ -4,7 +4,6 @@ Emulator Tipps&Tricks:
 
 While it is necessary to have the internet access permissions set in your android manifest (AndroidManifest.xml)  
 
-<!-- Zugriff auf's Internet -->
 <uses-permission android:name="android.permission.INTERNET" />
 <uses-permission android:name="android.permission.NETWORK" />
 <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
@@ -18,7 +17,7 @@ Because of screen resolutions and scale-dependent Pixels it is recommended to te
   
 ### Run your app multiple times
   
-If you want to test your app, say a chat app, you can run one in the emulator and one on your real device from the same Android Studio Window. Just start on both enviroments. If you have several Android Studio Windows open (with different projects), the emulator is a one and only instance, so it shows the same app in every window. Use desktop virtualisations or another machine, if you want more than one app instance running in emulators.
+If you want to test your app, say a chat app, you can run one in the emulator and one on your real device from the same Android Studio Window. Just start on both enviroments. You can even select multiple devices at once and then start them all together. If you have several Android Studio Windows open (with different projects), your virtual device in the emulator is a singel instance, so it shows the same app in every window. If you want to run different apps emulated, you need a virtual device for every instance. Go to AVD Android Virtual Device Manager and create another virtual device. You can dublicate the existing and give appropriate names. Of course you can also create different virtual devices to test on different screen sizes and or other settings.
 
 ### GPS Location
 
