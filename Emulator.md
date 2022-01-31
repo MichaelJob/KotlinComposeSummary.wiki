@@ -22,3 +22,9 @@ If you want to test your app, say a chat app, you can run one in the emulator an
 ### GPS Location
 
 You can set the emulators GPS Location to simulate any Location. If your app uses the GPS, make sure to start Google Maps an locate the emulator once before trying it in your app. Somehow the emulator needs this as to be able to handle GPS Location requests thereafter.
+
+### M1 Apple Silicon - Emulator 31.2.6 Bug
+
+If you try to run the emulator it will get stuck while connecting. This only happens if you use the new window-embedded emulator.
+If you run the emulator in Standalone mode it will work. Cmd+, Tools -> Emulator -> uncheck Launch in a tool window. You will need to kill all current running emulators with ActivityMonitor if they are stuck or reboot.
+Info taken from https://issuetracker.google.com/issues/216675028
